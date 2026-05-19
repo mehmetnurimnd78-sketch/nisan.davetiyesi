@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elif & Mehmet Nuri Nişanlanıyor!</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 5vh 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Tarih ve Saat Stili */
+        .date-time {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #8e44ad; /* Hafif bir mor/lila tonuyla vurguladım */
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 30px;
+            font-style: italic;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .animation-container {
+            width: 50vw;
+            min-width: 300px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            border: 5px solid #ffffff;
+            margin: 20px auto 40px auto;
+        }
+
+        .animation-container video {
+            width: 100%;
+            display: block;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .map-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 90%;
+            max-width: 400px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 20px 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+            opacity: 0;
+            transform: translateX(100vw);
+            animation: slideInRight 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+        }
+
+        .btn-google { background: linear-gradient(45deg, #4285F4, #34A853); animation-delay: 0.2s; }
+        .btn-apple { background: linear-gradient(45deg, #1a1a1a, #434343); animation-delay: 0.4s; }
+        .btn-yandex { background: linear-gradient(45deg, #FF0000, #cc0000); animation-delay: 0.6s; }
+
+        @keyframes slideInRight {
+            0% { opacity: 0; transform: translateX(100vw); }
+            80% { transform: translateX(-10px); opacity: 1; }
+            100% { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ELİF VE MEHMET NURİ</h1>
+    
+    <div class="date-time">30 Ağustos 2026, Pazar | 13:00</div>
+    
+    <p class="subtitle">Nişanımızda sizleri de yanımızda görmeyi çok isteriz.</p>
+
+    <div class="animation-container">
+        <video autoplay loop muted playsinline>
+            <source src="animasyon.mp4" type="video/mp4">
+            Tarayıcınız videoyu desteklemiyor.
+        </video>
+    </div>
+
+    <h2>KENT ORMANI DÜĞÜN SALONU</h2>
+
+    <div class="map-buttons">
+        <a href="https://www.google.com/maps/place/Bilecik+Kent+Orman%C4%B1+%C3%87ay+Bah%C3%A7esi+-+Restaurant+-+Cafe+ve+D%C3%BC%C4%9F%C3%BCn+Salonu/@40.1393406,29.9883332,16.88z/data=!4m6!3m5!1s0x14cb8fe7e33f56b5:0x935e646b998e11b2!8m2!3d40.1391385!4d29.988951!16s%2Fg%2F1x6n4hwq?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-google">Google Haritalar</a>
+        <a href="https://maps.apple.com/place?place-id=I713D3C614062A736&address=Ertu%C4%9Frul+Gazi+Cd.+46%2C+11100+Bilecik+Merkez+Bilecik%2C+T%C3%BCrkiye&coordinate=40.139155%2C29.989120&name=Bilecik+Kent+Orman%C4%B1+%C3%87ay+Bah%C3%A7esi&_provider=9902" target="_blank" class="btn btn-apple">Apple Haritalar</a>
+        <a href="https://yandex.com.tr/maps/103860/bilecik/?ll=29.989630%2C40.138781&mode=poi&poi%5Bpoint%5D=29.989101%2C40.139201&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D89833410948&z=18.94" target="_blank" class="btn btn-yandex">Yandex Haritalar</a>
+    </div>
+
+</body>
+</html>
